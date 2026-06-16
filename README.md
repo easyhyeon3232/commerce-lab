@@ -56,17 +56,11 @@ Spring 기반 커머스 주문/결제 실험 프로젝트입니다.
 - H2 Database
 - Gradle
 
-현재 저장소에는 Gradle 빌드 파일과 소스 구조를 먼저 세팅해 두었습니다. 이 환경에는 전역 Gradle/Maven이 설치되어 있지 않아서 Gradle Wrapper는 아직 포함하지 않았습니다.
+현재 저장소에는 Gradle 빌드 파일, Gradle Wrapper, 소스 구조를 세팅해 두었습니다. 전역 Gradle/Maven 설치 없이도 Wrapper로 실행할 수 있습니다.
 
 ## 실행 준비
 
-Gradle이 설치된 환경에서 다음을 실행해 Wrapper를 추가합니다.
-
-```bash
-gradle wrapper
-```
-
-그 다음부터는 아래 명령으로 실행합니다.
+아래 명령으로 실행합니다.
 
 ```bash
 ./gradlew bootRun
@@ -77,4 +71,3 @@ Windows PowerShell에서는 다음을 사용합니다.
 ```powershell
 .\gradlew.bat bootRun
 ```
-
